@@ -17,19 +17,37 @@
             <br>
             <form action="agregar.php" method="post">
                 <h2>Ingreso de Noticias</h2>
-                <label for="titulo">Titulo: </label>
-                <input type="text" name="titulo" id="titulo" placeholder="Ingresa titulo de la noticia" required /> <br><br>
-
-                <label for="autor">Autor: </label>
-                <input type="text" name="autor" id="autor" placeholder="Ingrese el autor" required/> <br><br>
-
-                <label for="categoria">Categoria: </label>
-                <input type="text" name="categoria" id="categoria" placeholder="Ingrese la categoria" required /> <br><br>
-
-                <label for="articulo">Articulo:</label><br>
-                <textarea name="articulo" id="articulo" cols="70" rows="15" required>Ingrese el contenido de la noticia</textarea><br><br>
-
-                <input type="submit" name="enviar" value="Enviar noticia"/>
+                <table>
+                    <tr>
+                        <td><label for="titulo">Titulo: </label></td>
+                        <td><input type="text" name="titulo" id="titulo" placeholder="Ingresa titulo de la noticia" required size="50" /></td>
+                    </tr>
+                    <tr>
+                        <td><label for="autor">Autor: </label></td>
+                        <td><input type="text" name="autor" id="autor" placeholder="Ingrese el autor" required size="35" /></td>
+                    </tr>
+                    <tr>
+                        <td><label for="categoria">Categoria: </label></td>
+                        <td>
+                            <select name="categoria" id="categoria" required>
+                                <option value="">Seleccionar categoría</option>
+                                <option value="politica">Política</option>
+                                <option value="policial">Policial</option>
+                                <option value="tecnologia">Tecnología</option>
+                                <option value="social">Social</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="articulo">Articulo:</label></td>
+                        <td><textarea name="articulo" id="articulo" cols="70" rows="15" required>Ingrese el contenido de la noticia</textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <input type="submit" name="enviar" value="Enviar noticia"/>
+                        </td>
+                    </tr>
+                </table>
             </form>
         </section>
         <?php include("piepag.php"); ?>

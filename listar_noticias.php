@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <title>Listar Noticias</title>
     <link href="css/estilos.css" rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="css/contenido.css">
     <meta name="viewport" content="width=device-width">
 </head>
 <body>
@@ -23,7 +22,6 @@
             $n = mysqli_num_rows($rs);
         ?>
         <section>
-            <article>
                 <table>
                     <tr>
                         <th>Id</th>
@@ -49,7 +47,6 @@
                         mysqli_close($link);
                     ?>
                 </table>
-            </article>
         </section>
         <?php
             include("piepag.php");

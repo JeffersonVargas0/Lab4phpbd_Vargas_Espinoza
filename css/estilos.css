@@ -37,3 +37,52 @@ tr:hover td {
     background: #d0dafd;
     color: #339;
 }
+
+/* Estilos modernos para formularios */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    padding: 10px 12px;
+    border: 1px solid #caced1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: "Lucida Sans Unicode", "Lucida Grande", Sans-Serif;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fdfdfd;
+    width: 100%;
+    max-width: 600px;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #081b5e;
+    box-shadow: 0 0 5px rgba(8, 27, 94, 0.4);
+    outline: none;
+    background-color: #ffffff;
+}
+
+input[type="submit"] {
+    background-color: #081b5e;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #08012c;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+input[type="submit"]:active {
+    transform: scale(0.98);
+}

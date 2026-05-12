@@ -24,23 +24,42 @@
             ?>
             <h3>EDITAR NOTICIA</h3>
             <form method="post" action="edita_noticia.php">
-                <label for="titulo">Titulo:</label>
-                <input type="text" name="titulo" id="titulo" value="<?php echo $campo["titulo"]; ?>" size="50" /> <br><br>
-
-                <label for="autor">Autor: </label>
-                <input type="text" name="autor" id="autor" value="<?php echo $campo["autor"]; ?>" size="35" /> <br><br>
-
-                <label for="categoria">Categoria:</label>
-                <input type="text" name="categoria" id="categoria" value="<?php echo $campo["categoria"]; ?>" size="35" /> <br><br>
-
-                <label for="articulo">Articulo:</label><br>
-                <textarea name="articulo" id="articulo" cols="70" rows="10"><?php echo $campo["articulo"]; ?></textarea><br><br>
-
-                <label for="fecha">Fecha:</label>
-                <input type="date" name="fecha" id="fecha" value="<?php echo $campo["fecha"]; ?>" /> <br><br>
-
-                <input type="submit" name="enviar" value="Editar noticia"/>
-                <input type="hidden" value="<?php echo $id; ?>" name="id" />
+                <table>
+                    <tr>
+                        <td><label for="titulo">Titulo:</label></td>
+                        <td><input type="text" name="titulo" id="titulo" value="<?php echo $campo["titulo"]; ?>" size="50" /></td>
+                    </tr>
+                    <tr>
+                        <td><label for="autor">Autor: </label></td>
+                        <td><input type="text" name="autor" id="autor" value="<?php echo $campo["autor"]; ?>" size="35" /></td>
+                    </tr>
+                    <tr>
+                        <td><label for="categoria">Categoria:</label></td>
+                        <td>
+                            <select name="categoria" id="categoria">
+                                <option value="">Seleccionar categoría</option>
+                                <option value="politica" <?php if($campo["categoria"] == 'politica') echo 'selected'; ?>>Política</option>
+                                <option value="policial" <?php if($campo["categoria"] == 'policial') echo 'selected'; ?>>Policial</option>
+                                <option value="tecnologia" <?php if($campo["categoria"] == 'tecnologia') echo 'selected'; ?>>Tecnología</option>
+                                <option value="social" <?php if($campo["categoria"] == 'social') echo 'selected'; ?>>Social</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="articulo">Articulo:</label></td>
+                        <td><textarea name="articulo" id="articulo" cols="70" rows="10"><?php echo $campo["articulo"]; ?></textarea></td>
+                    </tr>
+                    <tr>
+                        <td><label for="fecha">Fecha:</label></td>
+                        <td><input type="date" name="fecha" id="fecha" value="<?php echo $campo["fecha"]; ?>" /></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center;">
+                            <input type="submit" name="enviar" value="Editar noticia"/>
+                            <input type="hidden" value="<?php echo $id; ?>" name="id" />
+                        </td>
+                    </tr>
+                </table>
             </form>
         </section>
         <?php include("piepag.php"); ?>
